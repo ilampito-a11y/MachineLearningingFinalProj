@@ -1,0 +1,5 @@
+Model,Phase,Trials,Correct,Incorrect,Accuracy_percent,Reward
+MLP,initial,52,45,7,86.53846153846153,
+Random Forest,initial,52,48,4,92.3076923076923,
+MLP,live,130,95,35,73.07692307692308,60
+Random Forest,live,130,91,39,70.0,52
