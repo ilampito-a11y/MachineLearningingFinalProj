@@ -1,0 +1,3 @@
+MLP historical confidence was not logged; cannot reconstruct it from final model.
+Permutation importance uses pre-structured checkpoint, which may include earlier feedback; not equivalent to RF impurity importance.
+Live predictions are pre-update; initial test and live accuracy measure different things. Different speakers/recordings limit causal comparisons.
